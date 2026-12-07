@@ -1,0 +1,4 @@
+Name: Graveyard Shift: The Last Bus
+Hook: You drive the last bus of the night, and every passenger is a ghost with one unfinished errand.
+Core loop: Pick up a ghost, race its errand in 30 seconds, and drop it off before dawn.
+Why replay: Ghosts, errands, and the town map reshuffle every night, so no two shifts ever repeat.
